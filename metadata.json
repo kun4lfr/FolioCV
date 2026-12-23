@@ -1,0 +1,6 @@
+{
+  "name": "FolioCraft — Free AI Resume Builder & ATS Studio",
+  "description": "A completely free AI-powered resume builder with 100+ unique templates, live A4 editing, ATS analysis, job description matching, cover letter studio, and watermark-free PDF/DOCX/TXT exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
